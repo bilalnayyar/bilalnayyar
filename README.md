@@ -215,6 +215,9 @@ I'm a **Senior AI Engineer** from **Lahore, Pakistan** with **8+ years** of expe
 <summary><b>📜 Certifications</b></summary>
 <br/>
 
+- **Scrum Fundamentals Certified (SFC)** · SCRUMstudy · Sep 2026
+- **ClickUp Advanced AI Certificate of Completion** · ClickUp · Aug 2026
+- **ClickUp Novice Certificate of Completion** · ClickUp · Aug 2026
 - Machine Learning A-Z: Hands-On Python & R in Data Science
 - Power BI A-Z: Hands-On Power BI Training for Data Science
 - Python A-Z: Python for Data Science with Real Exercises
